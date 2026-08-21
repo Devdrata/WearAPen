@@ -1,0 +1,20 @@
+# computer-app (Python)
+computer-app/.venv/
+**/__pycache__/
+*.pyc
+
+# watch-app (Android/Gradle)
+watch-app/.gradle/
+watch-app/build/
+watch-app/app/build/
+watch-app/local.properties
+watch-app/.idea/
+watch-app/*.iml
+watch-app/*.zip
+watch-app/gradle-*-bin.zip
+
+# calibration is a local user artifact, not project source
+.wearapen/
+
+# IDE metadata
+.idea/
